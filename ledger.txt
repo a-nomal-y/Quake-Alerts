@@ -17,3 +17,4 @@ local-1796010320543-0 Ref: 2026-11-30T03:07:41Z | 51.77,177.15 | PAGER green | i
 local-1796010320544-1 Ref: 2026-11-30T03:18:10Z | 51.54,176.77 | PAGER green | ids gfz2026xkrb,us6000ueea
 local-1796010320706-h Ref: HZ tsu-us-65-miles-se-of-buldir-i-alaska-warning-20261130 | 2026-11-30T03:45:17Z
 local-1796014411382-h Ref: HZ tsu-us-65-miles-se-of-buldir-i-alaska-advisory-20261130 | 2026-11-30T04:53:26Z
+local-1796371329824-h Ref: HZ ash-sheveluch-20261204 | 2026-12-04T08:01:56Z
